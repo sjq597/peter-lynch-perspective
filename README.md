@@ -97,6 +97,14 @@ ls ~/.claude/skills/peter-lynch-perspective/
 # 应看到 SKILL.md 文件
 ```
 
+**方式三：OpenClaw 安装**
+
+如果你使用 [OpenClaw](https://github.com/openclaw/openclaw)，可以直接从 GitHub URL 安装：
+
+```bash
+openclaw skills install https://github.com/sjq597/peter-lynch-perspective
+```
+
 激活短语：
 - `用林奇的视角` / `林奇会怎么看` / `Peter Lynch perspective`
 - `这只股票怎么样` / `帮我用林奇的方法分析`
